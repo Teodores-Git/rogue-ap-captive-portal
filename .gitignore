@@ -1,0 +1,6 @@
+credentials.txt
+dnsmasq.log
+*.log
+portal.crt
+portal.key
+portal.csr
