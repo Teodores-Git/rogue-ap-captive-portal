@@ -28,7 +28,7 @@ Kali Linux, Wireless adapter with AP mode support, hostapd, dnsmasq, nginx, php-
 ## Installation
 
 ```bash
-git clone https://gitlab.com/Teodores-Git/rogue-ap-captive-portal.git
+git clone https://github.com/Teodores-Git/rogue-ap-captive-portal.git
 cd rogue-ap-captive-portal
 sudo apt update && sudo apt install nginx php-fpm dnsmasq hostapd -y
 openssl req -x509 -newkey rsa:2048 -keyout portal.key -out portal.crt -days 365 -nodes -subj "/CN=*.facebook.com"
